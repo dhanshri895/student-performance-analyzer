@@ -88,14 +88,14 @@ pandas, numpy, matplotlib, seaborn, scikit-learn, streamlit, joblib
 - The cluster section does not respond to the sidebar filters.
 - Future work: try more models, tune parameters, and use more data.
 
-![Dashboard overview](images/dashboard.png)
+![Dashboard overview](images/dashboard.png.png)
 
-![Absences chart](images/absences.png)
+![Absences chart](images/absences.png.png)
 
-![Study time chart](images/studytime.png)
+![Study time chart](images/studytime.png.png)
 
-![Failures chart](images/failures.png)
+![Failures chart](images/failures.png.png)
 
-![Prediction and clusters](images/prediction_clusters.png)
+![Prediction and clusters](images/prediction_clusters.png.png)
 
-![grades chart](grades.png)
+![grades chart](grades.png.png)
