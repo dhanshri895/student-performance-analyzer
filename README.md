@@ -98,4 +98,4 @@ pandas, numpy, matplotlib, seaborn, scikit-learn, streamlit, joblib
 
 ![Prediction and clusters](images/prediction_clusters.png.png)
 
-![grades chart](grades.png.png)
+![grades chart](images/grades.png.png)
